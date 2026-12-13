@@ -1,0 +1,17 @@
+dataset,window_hours,stratum,n_origin_target_pairs,mean_fraction_other_channels_missing
+beijing_multisite,24,all,501367,0.013070039629931338
+beijing_multisite,24,observed,491926,0.012383479174396323
+beijing_multisite,24,real6-23h,1946,0.09079156030014698
+beijing_multisite,24,real24h+,891,0.03349685625671289
+beijing_multisite,96,all,501367,0.01305109156834033
+beijing_multisite,96,observed,491926,0.012843563727283224
+beijing_multisite,96,real6-23h,1946,0.03338275232348683
+beijing_multisite,96,real24h+,891,0.02320305805968888
+shanghai_confirmation,24,all,31405,0.022921452452976096
+shanghai_confirmation,24,observed,30598,0.022814769250402298
+shanghai_confirmation,24,real6-23h,222,0.03348884598884598
+shanghai_confirmation,24,real24h+,64,0.0498046875
+shanghai_confirmation,96,all,31405,0.022832796946194497
+shanghai_confirmation,96,observed,30598,0.0226695975304953
+shanghai_confirmation,96,real6-23h,222,0.032433102745602745
+shanghai_confirmation,96,real24h+,64,0.040050688244047616

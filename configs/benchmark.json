@@ -1,0 +1,208 @@
+{
+  "datasets": {
+    "core": [
+      "beijing_multisite",
+      "shanghai_confirmation"
+    ],
+    "london": "kdd2018_london",
+    "bitgraph": [
+      "beijing_multisite",
+      "shanghai_confirmation",
+      "kdd2018_london"
+    ]
+  },
+  "horizon": 24,
+  "seeds": [
+    2021,
+    2022,
+    2023
+  ],
+  "tune_seed": 2021,
+  "tune_strategy": "locf",
+  "forecasters": [
+    "DLinear",
+    "PatchTST",
+    "iTransformer"
+  ],
+  "strategies": [
+    "mean",
+    "locf",
+    "linear",
+    "saits",
+    "mask"
+  ],
+  "train": {
+    "epochs": 10,
+    "batch_size": 32,
+    "weight_decay": 0.0,
+    "clip_grad_norm": 1.0
+  },
+  "defaults": {
+    "DLinear": {
+      "moving_avg": 25,
+      "learning_rate": 0.001
+    },
+    "PatchTST": {
+      "d_model": 64,
+      "d_ff": 128,
+      "e_layers": 2,
+      "n_heads": 4,
+      "dropout": 0.2,
+      "patch_len": 16,
+      "stride": 8,
+      "learning_rate": 0.0005
+    },
+    "iTransformer": {
+      "d_model": 64,
+      "d_ff": 128,
+      "e_layers": 2,
+      "n_heads": 4,
+      "dropout": 0.2,
+      "learning_rate": 0.0003
+    },
+    "GRUD": {
+      "hidden": 64,
+      "learning_rate": 0.001
+    },
+    "BiTGraph": {
+      "learning_rate": 0.001
+    }
+  },
+  "grid": {
+    "DLinear": {
+      "learning_rate": [
+        0.001,
+        0.0003
+      ]
+    },
+    "PatchTST": {
+      "learning_rate": [
+        0.0005,
+        0.0001
+      ],
+      "dropout": [
+        0.2,
+        0.4
+      ]
+    },
+    "iTransformer": {
+      "learning_rate": [
+        0.0003,
+        0.0001
+      ],
+      "d_model": [
+        64,
+        128
+      ]
+    },
+    "GRUD": {
+      "learning_rate": [
+        0.001,
+        0.0003
+      ],
+      "hidden": [
+        64,
+        128
+      ]
+    },
+    "BiTGraph": {
+      "learning_rate": [
+        0.001,
+        0.0003
+      ]
+    }
+  },
+  "augmentation": {
+    "p_none": 0.25,
+    "p_points": 0.25,
+    "p_block": 0.5,
+    "p_low": 0.1,
+    "p_high": 0.3,
+    "channel_fraction": 0.25,
+    "tail_probability": 0.5
+  },
+  "saits": {
+    "n_layers": 2,
+    "d_model": 256,
+    "n_heads": 4,
+    "d_ffn": 128,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "epochs": 100,
+    "patience": 10,
+    "learning_rate": 0.001,
+    "stride": 12,
+    "val_hide": 0.2
+  },
+  "saitsuni": {
+    "n_layers": 2,
+    "d_model": 256,
+    "n_heads": 4,
+    "d_ffn": 128,
+    "dropout": 0.1,
+    "batch_size": 512,
+    "epochs": 100,
+    "patience": 10,
+    "learning_rate": 0.002,
+    "stride": 24,
+    "val_hide": 0.2
+  },
+  "brits": {
+    "rnn_hidden_size": 128,
+    "batch_size": 32,
+    "epochs": 100,
+    "patience": 10,
+    "learning_rate": 0.001,
+    "stride": 12,
+    "val_hide": 0.2
+  },
+  "ridge": {
+    "lambda_grid": [
+      0.001,
+      0.01,
+      0.05,
+      0.1,
+      0.5,
+      1.0
+    ],
+    "val_hide": 0.2,
+    "seed": 2021,
+    "selected_lambda": {
+      "beijing_multisite": 0.01,
+      "shanghai_confirmation": 0.1,
+      "kdd2018_london": 0.1
+    }
+  },
+  "bootstrap": {
+    "block_hours": 168,
+    "reps": 2000,
+    "seed": 7,
+    "sensitivity_blocks": [
+      72,
+      168,
+      336
+    ]
+  },
+  "bitgraph": {
+    "epochs": 15,
+    "eval_batch_large": 128,
+    "eval_batch_small": 256,
+    "arch": {
+      "gcn_depth": 2,
+      "kernel_set": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "dropout": 0.3,
+      "subgraph_size": 5,
+      "node_dim": 3,
+      "conv_channels": 8,
+      "residual_channels": 8,
+      "skip_channels": 16,
+      "end_channels": 32,
+      "layers": 2
+    }
+  }
+}

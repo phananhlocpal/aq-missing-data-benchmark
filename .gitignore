@@ -1,0 +1,9 @@
+data/raw/
+data/processed/
+external/
+runs/
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

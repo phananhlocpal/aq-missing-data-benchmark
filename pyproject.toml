@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aqgap"
+version = "1.0.0"
+description = "A systematic evaluation of missing-data strategies for air quality forecasting under monitoring station outages"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch", "numpy", "pandas", "scipy", "einops", "reformer-pytorch", "pypots==2.0"]
+
+[tool.setuptools]
+packages = ["aqgap"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

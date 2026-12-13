@@ -1,0 +1,76 @@
+dataset,model,scenario,aug,imputer,n,mean,sd
+beijing_multisite,DLinear,natural,0,fixed imputer seed 2021,3,0.46722846454271805,7.174734541793335e-05
+beijing_multisite,DLinear,natural,1,matched imputer seed,3,0.4672844478525351,0.001168866270394138
+beijing_multisite,DLinear,natural,1,fixed imputer seed 2021,3,0.4691552822759786,0.0009657860060833025
+beijing_multisite,DLinear,tail96,0,fixed imputer seed 2021,3,0.4860943478533393,8.858605715384254e-05
+beijing_multisite,DLinear,tail96,1,matched imputer seed,3,0.48807797805700215,0.0011035831627367293
+beijing_multisite,DLinear,tail96,1,fixed imputer seed 2021,3,0.48785015572164414,0.001187632073225665
+beijing_multisite,DLinear,multi50_g96,0,fixed imputer seed 2021,3,0.5060296961692168,0.00011298534672166232
+beijing_multisite,DLinear,multi50_g96,1,matched imputer seed,3,0.5078171681071214,0.0020039189202866823
+beijing_multisite,DLinear,multi50_g96,1,fixed imputer seed 2021,3,0.507862105646745,0.0014468877647987792
+beijing_multisite,DLinear,station50_g96,0,fixed imputer seed 2021,3,0.5217240512240497,0.00013883061697666886
+beijing_multisite,DLinear,station50_g96,1,matched imputer seed,3,0.523311006405081,0.003952193228928909
+beijing_multisite,DLinear,station50_g96,1,fixed imputer seed 2021,3,0.523658385500902,0.0015333060959103388
+beijing_multisite,PatchTST,natural,0,fixed imputer seed 2021,3,0.46171808895021743,0.001360524311405125
+beijing_multisite,PatchTST,natural,1,matched imputer seed,3,0.46143844046338467,0.0012350125603086866
+beijing_multisite,PatchTST,natural,1,fixed imputer seed 2021,3,0.46178886900688637,0.0010023848448271876
+beijing_multisite,PatchTST,tail96,0,fixed imputer seed 2021,3,0.48183728395866693,0.0013314858356536735
+beijing_multisite,PatchTST,tail96,1,matched imputer seed,3,0.48326334044142166,0.0013079883446368173
+beijing_multisite,PatchTST,tail96,1,fixed imputer seed 2021,3,0.4815978093424344,0.0007510641855679715
+beijing_multisite,PatchTST,multi50_g96,0,fixed imputer seed 2021,3,0.500574835757713,0.0008768123062369921
+beijing_multisite,PatchTST,multi50_g96,1,matched imputer seed,3,0.5019860127696341,0.0005005326723208784
+beijing_multisite,PatchTST,multi50_g96,1,fixed imputer seed 2021,3,0.50036860221789,0.0009245638120975897
+beijing_multisite,PatchTST,station50_g96,0,fixed imputer seed 2021,3,0.5165479018314129,0.0008672855052637221
+beijing_multisite,PatchTST,station50_g96,1,matched imputer seed,3,0.5185256720956225,0.0028323581083129633
+beijing_multisite,PatchTST,station50_g96,1,fixed imputer seed 2021,3,0.5165391697998739,0.0008805808900485732
+beijing_multisite,iTransformer,natural,0,fixed imputer seed 2021,3,0.4516254989250678,0.000641856067575537
+beijing_multisite,iTransformer,natural,1,matched imputer seed,3,0.45191386380674,0.0009591710367611693
+beijing_multisite,iTransformer,natural,1,fixed imputer seed 2021,3,0.4522298212253888,0.0008380693344898258
+beijing_multisite,iTransformer,tail96,0,fixed imputer seed 2021,3,0.4660686524610474,0.0004391129184441498
+beijing_multisite,iTransformer,tail96,1,matched imputer seed,3,0.4681134343286259,0.0006913692079225289
+beijing_multisite,iTransformer,tail96,1,fixed imputer seed 2021,3,0.4669187746245152,0.0009066362314305091
+beijing_multisite,iTransformer,multi50_g96,0,fixed imputer seed 2021,3,0.4845961150492328,0.0003149649850004212
+beijing_multisite,iTransformer,multi50_g96,1,matched imputer seed,3,0.4864161541186937,0.000578818453784512
+beijing_multisite,iTransformer,multi50_g96,1,fixed imputer seed 2021,3,0.48542551300667497,0.0008846943313454358
+beijing_multisite,iTransformer,station50_g96,0,fixed imputer seed 2021,3,0.5017212218710775,0.0004950982441226204
+beijing_multisite,iTransformer,station50_g96,1,matched imputer seed,3,0.5047023023925705,0.003646387700879302
+beijing_multisite,iTransformer,station50_g96,1,fixed imputer seed 2021,3,0.5025673033956032,0.0010522518368748935
+shanghai_confirmation,DLinear,natural,0,fixed imputer seed 2021,3,0.39171692204433145,0.0005243859469707372
+shanghai_confirmation,DLinear,natural,1,matched imputer seed,3,0.3918986543684701,0.0002836363267369989
+shanghai_confirmation,DLinear,natural,1,fixed imputer seed 2021,3,0.39200529970084413,0.0002272751132088392
+shanghai_confirmation,DLinear,tail96,0,fixed imputer seed 2021,3,0.40667629147476764,0.00016853789604796056
+shanghai_confirmation,DLinear,tail96,1,matched imputer seed,3,0.4077600567557605,0.007595376543358571
+shanghai_confirmation,DLinear,tail96,1,fixed imputer seed 2021,3,0.40675036895664324,9.227649420754778e-05
+shanghai_confirmation,DLinear,multi50_g96,0,fixed imputer seed 2021,3,0.4215087078174217,0.00020644649989417255
+shanghai_confirmation,DLinear,multi50_g96,1,matched imputer seed,3,0.4423865785046022,0.040332447638686375
+shanghai_confirmation,DLinear,multi50_g96,1,fixed imputer seed 2021,3,0.42127761393637914,6.986553867080249e-05
+shanghai_confirmation,PatchTST,natural,0,fixed imputer seed 2021,3,0.4051317506447454,0.0004720161677854375
+shanghai_confirmation,PatchTST,natural,1,matched imputer seed,3,0.4065439485975848,0.0025972517989219053
+shanghai_confirmation,PatchTST,natural,1,fixed imputer seed 2021,3,0.4043033673445751,0.004711747703733243
+shanghai_confirmation,PatchTST,tail96,0,fixed imputer seed 2021,3,0.4156314502458176,0.001126103993475411
+shanghai_confirmation,PatchTST,tail96,1,matched imputer seed,3,0.42255836493584625,0.01275838622652288
+shanghai_confirmation,PatchTST,tail96,1,fixed imputer seed 2021,3,0.4158833499793578,0.004131690908241104
+shanghai_confirmation,PatchTST,multi50_g96,0,fixed imputer seed 2021,3,0.42699104218783074,0.0023566508460205215
+shanghai_confirmation,PatchTST,multi50_g96,1,matched imputer seed,3,0.46360749163197257,0.062310047957920625
+shanghai_confirmation,PatchTST,multi50_g96,1,fixed imputer seed 2021,3,0.42890689437676205,0.0025497782806838953
+shanghai_confirmation,iTransformer,natural,0,fixed imputer seed 2021,3,0.4040424420649959,0.0009294634905834968
+shanghai_confirmation,iTransformer,natural,1,matched imputer seed,3,0.4031796244915569,0.0007154851194381166
+shanghai_confirmation,iTransformer,natural,1,fixed imputer seed 2021,3,0.4030701596176016,0.000849754731765523
+shanghai_confirmation,iTransformer,tail96,0,fixed imputer seed 2021,3,0.4092018103997406,0.0009767532508783458
+shanghai_confirmation,iTransformer,tail96,1,matched imputer seed,3,0.4128507979373413,0.013284914627132735
+shanghai_confirmation,iTransformer,tail96,1,fixed imputer seed 2021,3,0.4082000428266739,0.0010906954962072505
+shanghai_confirmation,iTransformer,multi50_g96,0,fixed imputer seed 2021,3,0.4209816925240657,0.001237648581034509
+shanghai_confirmation,iTransformer,multi50_g96,1,matched imputer seed,3,0.45470308314545016,0.06326411012870081
+shanghai_confirmation,iTransformer,multi50_g96,1,fixed imputer seed 2021,3,0.42003375371479285,0.0014788931502522724
+kdd2018_london,DLinear,natural,1,fixed imputer seed 2021,3,0.5789016068053522,0.0009175067936457733
+kdd2018_london,DLinear,tail96,1,fixed imputer seed 2021,3,0.6114073023515291,0.0009641182248564797
+kdd2018_london,DLinear,multi50_g96,1,fixed imputer seed 2021,3,0.6196836772030626,0.0007035398926779783
+kdd2018_london,DLinear,station50_g96,1,fixed imputer seed 2021,3,0.6229648640203567,0.0006996423114681581
+kdd2018_london,PatchTST,natural,1,fixed imputer seed 2021,3,0.5930904383908345,0.0019719452921336733
+kdd2018_london,PatchTST,tail96,1,fixed imputer seed 2021,3,0.6217335628800155,0.002193234550005915
+kdd2018_london,PatchTST,multi50_g96,1,fixed imputer seed 2021,3,0.6305000912063616,0.0019213550584226255
+kdd2018_london,PatchTST,station50_g96,1,fixed imputer seed 2021,3,0.6334436703616922,0.002008853417422022
+kdd2018_london,iTransformer,natural,1,fixed imputer seed 2021,3,0.5980541530128325,0.0002570431021120524
+kdd2018_london,iTransformer,tail96,1,fixed imputer seed 2021,3,0.6222647462187151,0.00038013169342225795
+kdd2018_london,iTransformer,multi50_g96,1,fixed imputer seed 2021,3,0.6275758103306291,0.0003162884220740625
+kdd2018_london,iTransformer,station50_g96,1,fixed imputer seed 2021,3,0.6295121718087341,0.0003649000715046237
